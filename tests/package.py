@@ -19,7 +19,7 @@ with tempfile.TemporaryDirectory(prefix="hugo-content-package-") as directory:
         "static/hugo-content/lib/zoom.js",
         "static/hugo-content/lib/mathjax/tex-svg.js",
         "static/hugo-content/lib/mathjax/ui/safe.js",
-        "static/hugo-content/fonts/cmu.serif-roman.woff2",
+        "assets/hugo-content/fonts/cmu.serif-roman.woff2",
         "layouts/partials/content/body.html",
     ]:
         if not (module / relative).is_file():
